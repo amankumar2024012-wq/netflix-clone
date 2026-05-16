@@ -1,0 +1,482 @@
+body {
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.Navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;       
+  padding: 20px 50px;   
+  position: absolute; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 10;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 20px;                  
+  align-items: center;
+}
+
+
+.lang {
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: 1px solid white;
+  padding: 5px 15px;
+  border-radius: 4px;
+  margin-left: 0;
+}
+.logo img{
+  height: 150px;
+  width: auto;
+  opacity:1
+}
+
+.signin {
+  background-color: #e50914; 
+  color: white;
+  border: none;
+  padding: 7px 17px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.signin a {
+  color: white;
+   text-decoration: none;
+}
+.hero {
+  margin-top: 0;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url("netback.jpg") center/cover no-repeat;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+.hero-content {
+ text-align: center;
+  color: white;
+  z-index: 10;
+  margin-top: 50px;
+}
+
+.email-box {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.email-box input {
+  padding: 16px 20px ;
+  width: 400px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.email-box button {
+  background:#e50914;
+  padding: 12px 24px;
+  font-size: 1.5rem;
+  color: white;
+      font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.2s;
+}
+.hero-content h1{
+  font-weight: bolder ;
+  font-size: 2rem;
+}
+.email-box button:hover {
+  background-color: #c11119;
+}
+.hero-content p{
+  font-size: 1rem;
+  font-weight: bolder;
+}
+.trending {
+  position: relative;
+  background: #000;
+  padding-bottom: 50px;
+  overflow: hidden;
+}
+.curve-divider {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120%;
+  height: 100px;
+  border-top: 4px solid #E50914;
+  border-radius: 50% 60% 0 0; 
+  background: radial-gradient(50% 100% at 50% 0%, rgba(229, 9, 20, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+  z-index: 1;}
+  .trending-content {
+  position: relative;
+  z-index: 2;
+  padding: 80px 4% 20px 4%;}
+
+.trending-content h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;}
+.cards-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  overflow-x: auto;
+  padding-left: 20px;
+}
+.cards-container::-webkit-scrollbar {
+  display: none;
+}
+.cards-container {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;}
+.card {
+  position: relative;
+  min-width: 180px;
+  max-width: 180px;
+  height: 250px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;}
+
+  .cards img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 20px rgba(255,0,0,0.7);
+}
+.card:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.cards-container::-webkit-scrollbar {
+  display: none;}
+
+.card .rank {
+  position: absolute;
+  bottom: -15px;
+  left: -25px;
+  font-size: 110px; 
+  font-weight: 900;
+  color: #000; 
+  -webkit-text-stroke: 4px #737373; 
+  text-shadow: 0 0 10px rgba(0,0,0,0.8);
+  z-index: 10;
+  user-select: none;
+  font-family: 'Arial Black', sans-serif;
+}
+.card:first-child .rank {
+  left: -15px;}
+.slider-arrow {
+  position: absolute;
+  right: 10px;
+  background: rgba(20, 20, 20, 0.7);
+  width: 40px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 20;
+  border: 1px solid #333;
+}
+
+.slider-arrow span {
+  font-size: 2rem;
+  color: #fff;
+}
+
+.slider-arrow:hover {
+  background: rgba(40, 40, 40, 0.9);
+}
+.box-wrapper {
+  display: flex;
+  gap: 16px;
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+.reason-box {
+  background: linear-gradient(180deg, #192247 0%, #210e17 100%);
+  border-radius: 16px;
+  padding: 24px;
+  flex: 1;
+  min-width: 230px;
+  min-height: 380px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.reason-box h3 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+
+.reason-box p {
+  color: #d1d1d1;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.reason-box img.icon {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 60px; 
+  height: auto;}
+/* FAQ */
+.faq {
+  padding: 40px;
+}
+
+.faq-item {
+  background: #222;
+  margin: 10px 0;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  background: #2d2d2d;
+  transition: max-height 0.3s ease-out, padding 0.3s ease;
+  padding: 0 25px;
+}
+.faq-item.active .faq-answer {
+  max-height: 400px; 
+  padding: 20px 25px;}
+  .faq-item.active .plus-icon {
+  transform: rotate(45deg);
+}
+
+.faq-question {
+  cursor: pointer;
+  border-bottom: 1px solid black;
+}
+.features h2{
+  display: inline;
+  align-items: center;
+}
+.footer {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 40px;
+    color: #737373; 
+}
+
+.footer-contact {
+    margin-bottom: 30px;
+}
+
+.footer-contact a {
+    color: #737373;
+    text-decoration: underline;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 740px) {
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #737373;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-language select {
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    padding: 8px 15px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.footer-country {
+    font-size: 12px;
+}
+.last-box {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.last-box input {
+  padding: 16px 20px ;
+  width: 400px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.last-box button {
+  background:#e50914;
+  padding: 12px 24px;
+  font-size: 1.5rem;
+  color: white;
+      font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.2s;
+}
+.footer-cta {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto; 
+}
+
+.footer-cta p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+
+.footer-email {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap; 
+}
+
+.footer-email input {
+    padding: 16px;
+    width: 450px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #555;
+    color: white;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.footer-email button {
+    background-color: #e50914;
+    color: white;
+    padding: 12px 30px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.footer-email button:hover {
+    background-color: #c11119;
+}
+
+.arrow {
+    margin-left: 10px;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+@media (max-width: 600px) {
+    .footer-email input {
+        width: 100%;
+    }
+    .footer-email button {
+        width: auto;
+        font-size: 1.2rem;
+    }
+}
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+  position: relative;
+  margin: 10% auto;
+  width: 70%;
+  max-width: 800px;
+  background: #000;
+  border-radius: 8px;
+}
+
+.close-modal {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
